@@ -3,20 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111214">
-  <meta name="description" content="RedLine Cargo & Freight moves retail stock, appliances, and construction materials across Metro Manila and Luzon.">
-  <title>RedLine Cargo & Freight | Trucking Logistics</title>
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Trailblaze Transport delivers retail stock, appliances, and construction materials across Metro Manila and Luzon. Driven to Deliver. Built for Heavy Duty.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Trailblaze Transport">
+  <meta property="og:title" content="Trailblaze Transport | Driven to Deliver">
+  <meta property="og:description" content="Heavy-duty freight and delivery across Metro Manila and Luzon. Driven to Deliver. Built for Heavy Duty.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Trailblaze Transport | Driven to Deliver">
+  <meta name="twitter:description" content="Heavy-duty freight and delivery across Metro Manila and Luzon. Driven to Deliver. Built for Heavy Duty.">
+  <title>Trailblaze Transport | Freight &amp; Trucking</title>
   <style>
     :root {
       color-scheme: light;
-      --red: #d90429;
+      --red: #D90429;
       --red-dark: #a0031e;
-      --ink: #111214;
-      --charcoal: #1c1e22;
+      --ink: #111111;
+      --charcoal: #2B2D42;
       --muted: #656970;
       --line: #e4e5e8;
       --paper: #f5f5f6;
-      --white: #fff;
+      --white: #FFFFFF;
       --green: #23804d;
       --shadow: 0 18px 48px rgb(18 19 22 / 12%);
       --content: 1160px;
@@ -61,7 +68,7 @@
       z-index: 20;
       top: 0;
       border-bottom: 3px solid var(--red);
-      background: rgb(17 18 20 / 97%);
+      background: rgb(17 17 17 / 97%);
       color: var(--white);
       backdrop-filter: blur(12px);
     }
@@ -99,7 +106,7 @@
       overflow: hidden;
       background:
         radial-gradient(ellipse at 82% 55%, rgb(217 4 41 / 19%), transparent 34%),
-        linear-gradient(116deg, #121316 0%, #17191d 56%, #24252a 100%);
+        linear-gradient(116deg, #111111 0%, #17191d 56%, #2B2D42 100%);
       color: var(--white);
     }
     .hero::after {
@@ -164,7 +171,7 @@
       min-height: 45px;
       border: 1px solid #44474d;
       border-radius: 4px;
-      background: #111214;
+      background: var(--ink);
       color: var(--white);
       padding: 10px 12px;
     }
@@ -178,8 +185,9 @@
     .quote-footnote { margin: 12px 0 0; color: #a9abb0; font-size: .74rem; }
 
     .fleet-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    .fleet-card { overflow: hidden; border: 1px solid #383a3f; border-radius: 6px; background: #1c1e22; }
-    .fleet-visual { display: grid; min-height: 120px; place-items: center; background: linear-gradient(135deg, #292b30, #17181b); color: #ff536e; font-size: 2.6rem; }
+    .fleet-card { overflow: hidden; border: 1px solid #383a3f; border-radius: 6px; background: var(--charcoal); }
+    .fleet-visual { display: grid; height: 172px; place-items: center; background: linear-gradient(135deg, #fff, #e8e9ed); padding: 10px; }
+    .fleet-photo { display: block; width: 100%; height: 100%; object-fit: contain; }
     .fleet-card-content { padding: 18px; }
     .fleet-card h3 { margin: 0 0 7px; }
     .fleet-card p { color: #babcc1; font-size: .84rem; }
@@ -222,13 +230,13 @@
     .contact-copy h2 { margin: 11px 0; font-size: clamp(2rem, 4vw, 2.7rem); line-height: 1.12; letter-spacing: -.04em; }
     .contact-copy p { color: #b9bbc0; }
     .contact-note { margin-top: 24px; border-left: 3px solid var(--red); padding: 8px 0 8px 14px; color: #d5d6d9; font-size: .88rem; }
-    .contact-form { border-radius: 7px; background: #1c1e22; padding: 26px; }
+    .contact-form { border-radius: 7px; background: var(--charcoal); padding: 26px; }
     .contact-form .field label { color: #eee; }
-    .contact-form .field input, .contact-form .field select, .contact-form .field textarea { background: #111214; }
+    .contact-form .field input, .contact-form .field select, .contact-form .field textarea { background: var(--ink); }
     .contact-form .button { margin-top: 16px; }
     .contact-form .form-result { background: #15291d; }
 
-    footer { border-top: 2px solid var(--red); background: #090a0b; color: #aeb0b5; padding: 32px 0; }
+    footer { border-top: 2px solid var(--red); background: var(--ink); color: #aeb0b5; padding: 32px 0; }
     .footer-grid { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
     .footer-links a { color: #e5e5e7; font-size: .84rem; text-decoration: none; }
@@ -258,7 +266,7 @@
         flex-direction: column;
         gap: 0;
         border-bottom: 1px solid #34363a;
-        background: #151619;
+        background: var(--ink);
         padding: 8px 17px 15px;
       }
       .nav-links.is-open { display: flex; }
@@ -305,7 +313,7 @@
 <body>
   <header class="site-header">
     <div class="wrap nav-shell">
-      <a class="logo" href="#home" aria-label="RedLine Cargo home">RED<span>LINE</span> CARGO</a>
+      <a class="logo" href="#home" aria-label="Trailblaze Transport home">TRAIL<span>BLAZE</span> TRANSPORT</a>
       <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">☰</button>
       <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
         <a href="#services">Services</a>
@@ -316,7 +324,7 @@
         <a href="#corporate">Corporate</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a class="nav-cta" href="#contact">Request a booking <span aria-hidden="true">→</span></a>
+      <a class="nav-cta" href="#contact">Book Now <span aria-hidden="true">→</span></a>
     </div>
   </header>
 
@@ -325,7 +333,7 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <span class="eyebrow">Metro Manila · Luzon</span>
-          <h1>Heavy-duty trucking. <span>Zero delays.</span></h1>
+          <h1>Driven to Deliver. <span>Built for Heavy Duty.</span></h1>
           <p>From retail stock and large appliances to bulk construction materials, move your cargo with a crew that keeps every delivery on track.</p>
           <div class="hero-actions">
             <a class="button" href="#rates">Get an estimate <span aria-hidden="true">→</span></a>
@@ -337,7 +345,7 @@
             <span>Clear estimate before booking</span>
           </div>
         </div>
-        <div class="hero-art" aria-label="Illustration of a RedLine freight truck" role="img">
+        <div class="hero-art" aria-label="Illustration of a Trailblaze Transport freight truck" role="img">
           <svg class="truck-illustration" viewBox="0 0 580 330" aria-hidden="true">
             <defs>
               <linearGradient id="box" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f2f2f3"/><stop offset="1" stop-color="#bfc1c5"/></linearGradient>
@@ -348,9 +356,9 @@
             <path d="M354 127h94l68 64v37H354z" fill="url(#cab)"/>
             <path d="M378 141h57l43 42h-100z" fill="#32363c"/>
             <path d="M385 147h45l31 30h-76z" fill="#a8d7e8"/>
-            <path d="M83 94h264v16H83z" fill="#d90429"/>
-            <text x="102" y="158" fill="#202126" font-family="Arial,sans-serif" font-size="26" font-weight="800" letter-spacing="2">REDLINE</text>
-            <text x="103" y="181" fill="#64666b" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">CARGO &amp; FREIGHT</text>
+            <path d="M83 94h264v16H83z" fill="#D90429"/>
+            <text x="102" y="158" fill="#202126" font-family="Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="1">TRAILBLAZE</text>
+            <text x="103" y="181" fill="#64666b" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">TRANSPORT</text>
             <path d="M352 197h37v31h-37z" fill="#a0031e"/>
             <circle cx="164" cy="237" r="36" fill="#191a1d"/><circle cx="164" cy="237" r="17" fill="#aeb0b4"/><circle cx="164" cy="237" r="7" fill="#54565b"/>
             <circle cx="418" cy="237" r="36" fill="#191a1d"/><circle cx="418" cy="237" r="17" fill="#aeb0b4"/><circle cx="418" cy="237" r="7" fill="#54565b"/>
@@ -362,7 +370,7 @@
       </div>
     </section>
 
-    <div class="trust-bar" aria-label="RedLine service highlights">
+    <div class="trust-bar" aria-label="Trailblaze Transport service highlights">
       <div class="wrap trust-items">
         <div class="trust-item"><span class="trust-icon" aria-hidden="true">↗</span><div><b>Flexible fleet</b><small>MPV to 10-wheeler</small></div></div>
         <div class="trust-item"><span class="trust-icon" aria-hidden="true">◎</span><div><b>Route visibility</b><small>Tracking demo available</small></div></div>
@@ -421,7 +429,7 @@
                 </tbody>
               </table>
             </div>
-            <p class="disclaimer"><span class="demo-badge">Demo rates</span> These figures are illustrative only, not a live RedLine tariff or binding quote. Actual costs may vary with route, tolls, cargo, helpers, and availability.</p>
+            <p class="disclaimer"><span class="demo-badge">Demo rates</span> These figures are illustrative only, not a live Trailblaze Transport tariff or binding quote. Actual costs may vary with route, tolls, cargo, helpers, and availability.</p>
           </div>
           <form class="quote-box" id="quote-form">
             <h3>Quick freight estimate</h3>
@@ -450,7 +458,7 @@
             </div>
             <button class="button" type="submit">Calculate demo estimate</button>
             <div class="estimate-result" id="estimate-result" aria-live="polite"></div>
-            <p class="quote-footnote">For planning only. This calculator does not contact RedLine or reserve a vehicle.</p>
+            <p class="quote-footnote">For planning only. This calculator does not contact Trailblaze Transport or reserve a vehicle.</p>
           </form>
         </div>
       </div>
@@ -464,10 +472,10 @@
           <p>Right-sized vehicles help protect your cargo and keep your delivery moving.</p>
         </div>
         <div class="fleet-grid">
-          <article class="fleet-card"><div class="fleet-visual" aria-hidden="true">▰</div><div class="fleet-card-content"><h3>MPV &amp; L300 van</h3><p>Agile city deliveries for cartons, parcels, and compact retail loads.</p><span class="capacity">Up to 800 kg · enclosed</span></div></article>
-          <article class="fleet-card"><div class="fleet-visual" aria-hidden="true">▰</div><div class="fleet-card-content"><h3>4-wheeler closed van</h3><p>Weather-protected space for appliances, furniture, and store replenishment.</p><span class="capacity">Enclosed · cargo-secured</span></div></article>
-          <article class="fleet-card"><div class="fleet-visual" aria-hidden="true">▰</div><div class="fleet-card-content"><h3>6-wheeler dropside</h3><p>Open-bed hauling for bulky building materials and oversized cargo.</p><span class="capacity">Heavy-duty · flexible loading</span></div></article>
-          <article class="fleet-card"><div class="fleet-visual" aria-hidden="true">▰</div><div class="fleet-card-content"><h3>10-wheeler wing van</h3><p>High-capacity option for palletized freight and large-volume shipments.</p><span class="capacity">Bulk freight · side access</span></div></article>
+          <article class="fleet-card"><div class="fleet-visual"><img class="fleet-photo" src="assets/vehicles/L300-FB_1080_FL.webp" alt="White Mitsubishi L300 van" loading="lazy" decoding="async"></div><div class="fleet-card-content"><h3>MPV &amp; L300 van</h3><p>Agile city deliveries for cartons, parcels, and compact retail loads.</p><span class="capacity">Up to 800 kg · enclosed</span></div></article>
+          <article class="fleet-card"><div class="fleet-visual"><img class="fleet-photo" src="assets/vehicles/Aluminum-C-VAN-4-Wheeler-Truck-9-m.jpg" alt="White four-wheel closed delivery van" loading="lazy" decoding="async"></div><div class="fleet-card-content"><h3>4-wheeler closed van</h3><p>Weather-protected space for appliances, furniture, and store replenishment.</p><span class="capacity">Enclosed · cargo-secured</span></div></article>
+          <article class="fleet-card"><div class="fleet-visual"><img class="fleet-photo" src="assets/vehicles/isuzu-n-series-nqr75l-dropside-61a4cec88659e.jpg" alt="White Isuzu NQR dropside truck" loading="lazy" decoding="async"></div><div class="fleet-card-content"><h3>6-wheeler dropside</h3><p>Open-bed hauling for bulky building materials and oversized cargo.</p><span class="capacity">Heavy-duty · flexible loading</span></div></article>
+          <article class="fleet-card"><div class="fleet-visual"><img class="fleet-photo" src="assets/vehicles/FJ-2528R.webp" alt="White Fuso FJ wing van truck" loading="lazy" decoding="async"></div><div class="fleet-card-content"><h3>10-wheeler wing van</h3><p>High-capacity option for palletized freight and large-volume shipments.</p><span class="capacity">Bulk freight · side access</span></div></article>
         </div>
       </div>
     </section>
@@ -497,7 +505,7 @@
       <div class="wrap">
         <div class="section-heading">
           <span class="eyebrow">People who move things forward</span>
-          <h2>The <span>6-person team</span> behind RedLine</h2>
+          <h2>The <span>6-person team</span> behind Trailblaze Transport</h2>
           <p>A focused team coordinating your load, route, and delivery handoff.</p>
         </div>
         <div class="team-grid">
@@ -526,7 +534,7 @@
         </div>
         <div class="faq-list">
           <details><summary>Which areas do you serve?</summary><p>The sample site describes service across Metro Manila and Luzon. Confirm route coverage and availability when arranging a real delivery.</p></details>
-          <details><summary>How accurate is the rate calculator?</summary><p>It is a front-end demonstration using sample base fares and representative distances. It does not account for live tolls, exact routing, cargo requirements, or actual RedLine pricing.</p></details>
+          <details><summary>How accurate is the rate calculator?</summary><p>It is a front-end demonstration using sample base fares and representative distances. It does not account for live tolls, exact routing, cargo requirements, or actual Trailblaze Transport pricing.</p></details>
           <details><summary>Can I track a real shipment here?</summary><p>No. The tracking form only returns two sample shipments for demonstration. It is not connected to a GPS, dispatch, or customer account system.</p></details>
           <details><summary>Does the booking form reserve a truck?</summary><p>No. Submitting the form displays a local demo confirmation only. It does not transmit or store your information and does not create an actual booking.</p></details>
           <details><summary>Can I request helpers for loading?</summary><p>Helper availability depends on the cargo and delivery requirements. Include the details in the booking inquiry so the team can review them.</p></details>
@@ -566,8 +574,8 @@
   <footer>
     <div class="wrap footer-grid">
       <div>
-        <a class="logo" href="#home">RED<span>LINE</span> CARGO</a>
-        <p class="copyright">© 2026 RedLine Cargo &amp; Freight Services · Pasig City, Metro Manila</p>
+        <a class="logo" href="#home">TRAIL<span>BLAZE</span> TRANSPORT</a>
+        <p class="copyright">© 2026 Trailblaze Transport · Pasig City, Metro Manila</p>
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="#services">Services</a><a href="#rates">Rates</a><a href="#tracking">Track</a><a href="#team">Our team</a><a href="#contact">Contact</a>
