@@ -1,6 +1,6 @@
 # Trailblaze Transport website demo
 
-A responsive, dependency-free single-page website for the Trailblaze Transport concept. The site uses the official crimson, asphalt black, chrome-silver, and white palette; its full logo is shown on a white badge at its 220-pixel minimum screen width.
+A responsive, dependency-free single-page website for the Trailblaze Transport concept. The site uses the official crimson, asphalt black, chrome-silver, and white palette; its full logo is displayed at its 220-pixel minimum screen width with a fine white outline on dark headers.
 
 ## Run locally
 

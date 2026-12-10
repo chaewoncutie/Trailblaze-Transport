@@ -101,8 +101,8 @@
       backdrop-filter: blur(12px);
     }
     .nav-shell { display: flex; min-height: 176px; align-items: center; justify-content: space-between; gap: 22px; }
-    .logo { display: inline-flex; flex: 0 0 auto; align-items: center; border-radius: 4px; background: var(--white); padding: 10px; text-decoration: none; }
-    .logo img { display: block; width: 220px; height: auto; object-fit: contain; object-position: center; }
+    .logo { display: inline-flex; flex: 0 0 auto; align-items: center; text-decoration: none; }
+    .logo img { display: block; width: 220px; height: auto; filter: drop-shadow(1px 0 0 var(--white)) drop-shadow(-1px 0 0 var(--white)) drop-shadow(0 1px 0 var(--white)) drop-shadow(0 -1px 0 var(--white)); object-fit: contain; object-position: center; }
     .nav-links { display: flex; align-items: center; gap: clamp(13px, 2vw, 25px); }
     .nav-links a { color: var(--silver); font-size: .88rem; font-weight: 650; text-decoration: none; transition: color .18s ease; }
     .nav-links a:hover { color: var(--white); text-decoration: underline; text-decoration-color: var(--red); }
