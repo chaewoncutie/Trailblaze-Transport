@@ -497,8 +497,8 @@
             <h3>Quick freight estimate</h3>
             <p>Tell us the route and vehicle size to calculate an example fare.</p>
             <div class="form-grid">
-              <div class="field"><label for="pickup-city">Pickup city</label><input id="pickup-city" name="pickup" type="text" placeholder="e.g. Pasig City" required></div>
-              <div class="field"><label for="dropoff-city">Drop-off city</label><input id="dropoff-city" name="dropoff" type="text" placeholder="e.g. Calamba, Laguna" required></div>
+              <div class="field"><label for="pickup-city">Pickup city</label><input id="pickup-city" name="pickup" type="text" list="luzon-city-suggestions" placeholder="e.g. Parañaque City" required></div>
+              <div class="field"><label for="dropoff-city">Drop-off city</label><input id="dropoff-city" name="dropoff" type="text" list="luzon-city-suggestions" placeholder="e.g. Calamba City, Laguna" required></div>
               <div class="field field-wide">
                 <label for="vehicle">Vehicle type</label>
                 <select id="vehicle" name="vehicle" required>
@@ -668,8 +668,8 @@
                 <option value="">Select cargo type</option><option>Small packages / retail stock</option><option>Large home appliances</option><option>Construction materials</option><option>Other freight</option>
               </select>
             </div>
-            <div class="field"><label for="booking-pickup">Pickup location</label><input id="booking-pickup" name="pickup" type="text" placeholder="City or address" required></div>
-            <div class="field"><label for="booking-dropoff">Delivery location</label><input id="booking-dropoff" name="dropoff" type="text" placeholder="City or address" required></div>
+            <div class="field"><label for="booking-pickup">Pickup location</label><input id="booking-pickup" name="pickup" type="text" list="luzon-city-suggestions" placeholder="City or address" required></div>
+            <div class="field"><label for="booking-dropoff">Delivery location</label><input id="booking-dropoff" name="dropoff" type="text" list="luzon-city-suggestions" placeholder="City or address" required></div>
             <div class="field field-wide"><label for="booking-notes">Anything else we should know? <span style="font-weight:400">(optional)</span></label><textarea id="booking-notes" name="notes" placeholder="Cargo size, preferred date, helper requirements…"></textarea></div>
           </div>
           <button class="button" type="submit">Preview booking request <span aria-hidden="true">→</span></button>
@@ -683,13 +683,93 @@
     <div class="wrap footer-grid">
       <div>
         <a class="logo" href="#home" aria-label="Trailblaze Transport home"><img src="assets/brand/trailblaze-transport-logo.png" alt="Trailblaze Transport — Driven to Deliver. Built for Heavy Duty." loading="lazy" decoding="async"></a>
-        <p class="copyright">© <span id="copyright-year">2026</span> Trailblaze Transport · Pasig City, Metro Manila</p>
+        <p class="copyright">© <span id="copyright-year">2026</span> Trailblaze Transport · Parañaque City, Metro Manila</p>
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="#services">Services</a><a href="#rates">Rates</a><a href="#tracking">Track</a><a href="#team">Leadership</a><a href="#about">About</a><a href="#contact">Contact</a>
       </nav>
     </div>
   </footer>
+
+  <datalist id="luzon-city-suggestions">
+    <option value="Alaminos City, Pangasinan"></option>
+    <option value="Angeles City, Pampanga"></option>
+    <option value="Antipolo City, Rizal"></option>
+    <option value="Bacoor City, Cavite"></option>
+    <option value="Baguio City, Benguet"></option>
+    <option value="Balanga City, Bataan"></option>
+    <option value="Baliwag City, Bulacan"></option>
+    <option value="Batac City, Ilocos Norte"></option>
+    <option value="Batangas City, Batangas"></option>
+    <option value="Biñan City, Laguna"></option>
+    <option value="Cabanatuan City, Nueva Ecija"></option>
+    <option value="Cabuyao City, Laguna"></option>
+    <option value="Calaca City, Batangas"></option>
+    <option value="Calamba City, Laguna"></option>
+    <option value="Calapan City, Oriental Mindoro"></option>
+    <option value="Caloocan City, Metro Manila"></option>
+    <option value="Candon City, Ilocos Sur"></option>
+    <option value="Carmona City, Cavite"></option>
+    <option value="Cauayan City, Isabela"></option>
+    <option value="Cavite City, Cavite"></option>
+    <option value="Dagupan City, Pangasinan"></option>
+    <option value="Dasmariñas City, Cavite"></option>
+    <option value="Gapan City, Nueva Ecija"></option>
+    <option value="General Trias City, Cavite"></option>
+    <option value="Ilagan City, Isabela"></option>
+    <option value="Imus City, Cavite"></option>
+    <option value="Iriga City, Camarines Sur"></option>
+    <option value="Laoag City, Ilocos Norte"></option>
+    <option value="Las Piñas City, Metro Manila"></option>
+    <option value="Legazpi City, Albay"></option>
+    <option value="Ligao City, Albay"></option>
+    <option value="Lipa City, Batangas"></option>
+    <option value="Lucena City, Quezon"></option>
+    <option value="Mabalacat City, Pampanga"></option>
+    <option value="Makati City, Metro Manila"></option>
+    <option value="Malabon City, Metro Manila"></option>
+    <option value="Malolos City, Bulacan"></option>
+    <option value="Mandaluyong City, Metro Manila"></option>
+    <option value="Manila City, Metro Manila"></option>
+    <option value="Marikina City, Metro Manila"></option>
+    <option value="Masbate City, Masbate"></option>
+    <option value="Meycauayan City, Bulacan"></option>
+    <option value="Muntinlupa City, Metro Manila"></option>
+    <option value="Naga City, Camarines Sur"></option>
+    <option value="Navotas City, Metro Manila"></option>
+    <option value="Olongapo City, Zambales"></option>
+    <option value="Palayan City, Nueva Ecija"></option>
+    <option value="Parañaque City, Metro Manila"></option>
+    <option value="Pasay City, Metro Manila"></option>
+    <option value="Pasig City, Metro Manila"></option>
+    <option value="Puerto Princesa City, Palawan"></option>
+    <option value="Quezon City, Metro Manila"></option>
+    <option value="San Carlos City, Pangasinan"></option>
+    <option value="San Fernando City, La Union"></option>
+    <option value="San Fernando City, Pampanga"></option>
+    <option value="San Jose City, Nueva Ecija"></option>
+    <option value="San Jose Del Monte City, Bulacan"></option>
+    <option value="San Juan City, Metro Manila"></option>
+    <option value="San Pablo City, Laguna"></option>
+    <option value="San Pedro City, Laguna"></option>
+    <option value="Santa Rosa City, Laguna"></option>
+    <option value="Santiago City, Isabela"></option>
+    <option value="Science City of Muñoz, Nueva Ecija"></option>
+    <option value="Sorsogon City, Sorsogon"></option>
+    <option value="Sto. Tomas City, Batangas"></option>
+    <option value="Tabaco City, Albay"></option>
+    <option value="Tabuk City, Kalinga"></option>
+    <option value="Tagaytay City, Cavite"></option>
+    <option value="Taguig City, Metro Manila"></option>
+    <option value="Tanauan City, Batangas"></option>
+    <option value="Tarlac City, Tarlac"></option>
+    <option value="Tayabas City, Quezon"></option>
+    <option value="Trece Martires City, Cavite"></option>
+    <option value="Tuguegarao City, Cagayan"></option>
+    <option value="Urdaneta City, Pangasinan"></option>
+    <option value="Valenzuela City, Metro Manila"></option>
+    <option value="Vigan City, Ilocos Sur"></option>
+  </datalist>
 
   <script>
     const menuToggle = document.querySelector(".menu-toggle");
