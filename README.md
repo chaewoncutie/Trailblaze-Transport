@@ -17,6 +17,7 @@ Then visit `http://localhost:8000`.
 - **Estimate a rate:** choose a sample vehicle and distance band. The rates are illustrative and are not live Trailblaze Transport prices.
 - **Track a shipment:** use `RL-2026-1048` or `RL-2026-2037` to view sample status updates. No GPS or dispatch data is connected.
 - **Preview a booking request:** fill in the contact form to see a local demo confirmation. The form does not transmit or persist submitted details and does not create a real booking.
+- **Contact us:** open the official Facebook page to message the team or visit the Instagram profile.
 - **City suggestions:** start typing in a pickup or drop-off field to see Metro Manila and Luzon city suggestions. Street addresses and other free-text locations are also accepted. The list follows the [PSA PSGC 2Q 2026 release](https://github.com/Tenasia/ph-psgc) (30 June 2026).
 - **Leadership and About:** introduces the seven founding partners and their operational roles. SLA and insurance terms are flagged for verification before launch.
 

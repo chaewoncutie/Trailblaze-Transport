@@ -278,6 +278,9 @@
     .contact-copy h2 { margin: 11px 0; font-size: clamp(2rem, 4vw, 2.7rem); line-height: 1.12; letter-spacing: -.04em; }
     .contact-copy p { color: var(--silver); }
     .contact-note { margin-top: 24px; border-left: 3px solid var(--red); padding: 8px 0 8px 14px; color: var(--silver); font-size: .88rem; }
+    .social-contact { display: grid; gap: 10px; margin-top: 24px; }
+    .social-contact a { display: flex; min-height: 46px; align-items: center; justify-content: space-between; border: 1px solid var(--silver); border-radius: 4px; padding: 10px 14px; color: var(--white); font-weight: 700; text-decoration: none; transition: background .18s ease, border-color .18s ease; }
+    .social-contact a:hover { border-color: var(--red); background: rgb(217 4 41 / 14%); }
     .contact-form { border-radius: 7px; background: var(--charcoal); padding: 26px; }
     .contact-form .field label { color: var(--white); }
     .contact-form .field input, .contact-form .field select, .contact-form .field textarea { background: var(--ink); }
@@ -656,6 +659,10 @@
           <span class="eyebrow">Start a conversation</span>
           <h2>Tell us what <span style="color:var(--red)">you need to move.</span></h2>
           <p>Share a few shipment details and we’ll show you what a booking request could look like.</p>
+          <div class="social-contact" aria-label="Contact Trailblaze Transport on social media">
+            <a href="https://www.facebook.com/profile.php?id=61596851416449" target="_blank" rel="noopener noreferrer">Message us on Facebook <span aria-hidden="true">↗</span></a>
+            <a href="https://www.instagram.com/trailblaizetransport/" target="_blank" rel="noopener noreferrer">Visit us on Instagram <span aria-hidden="true">↗</span></a>
+          </div>
           <div class="contact-note"><strong>Prototype notice:</strong> this demo form runs only in your browser. It does not send, save, or book anything.</div>
         </div>
         <form class="contact-form" id="booking-form">
